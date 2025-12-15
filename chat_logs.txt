@@ -1,0 +1,54 @@
+
+Time: 2025-12-15 00:06:58.408337
+Chat: rabbitwhite929
+Sender ID: 8337862050
+Message: hi
+------------------------
+
+Time: 2025-12-15 00:07:02.688227
+Chat: rabbitwhite929
+Sender ID: 8337862050
+Message: hello
+------------------------
+
+Time: 2025-12-15 00:08:06.684177
+Chat: rabbitwhite929
+Sender ID: 8337862050
+Message: hi
+------------------------
+
+Time: 2025-12-15 00:09:48.650767
+Chat: rabbitwhite929
+Sender ID: 8337862050
+Message: 
+------------------------
+
+Time: 2025-12-15 00:19:46.409812
+Chat: rabbitwhite929
+Sender ID: 8337862050
+Message: 
+------------------------
+
+Time: 2025-12-15 00:21:47.079791
+Chat: rabbitwhite929
+Sender ID: 8337862050
+Message: hhhhhhhhhhhhhh
+------------------------
+
+Time: 2025-12-15 00:22:26.780541
+Chat: rabbitwhite929
+Sender ID: 8337862050
+Media saved to: downloaded_media\chat_logs.txt
+------------------------
+
+Time: 2025-12-15 00:24:13.341163
+Chat: rabbitwhite929
+Sender ID: 8337862050
+Media saved to: downloaded_media\123.txt
+------------------------
+
+Time: 2025-12-15 00:24:55.122493
+Chat: rabbitwhite929
+Sender ID: 8337862050
+Message: hi
+------------------------
